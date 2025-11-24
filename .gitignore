@@ -86,6 +86,3 @@ api_keys.txt
 *.tmp
 *.temp
 *.bak
-
-# LLaMA-Factory framework (should be installed separately)
-LLaMA-Factory/
