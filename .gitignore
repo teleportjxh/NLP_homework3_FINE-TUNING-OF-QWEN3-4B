@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# Model files (too large for git)
+models/
+*.bin
+*.safetensors
+*.gguf
+*.pth
+*.pt
+
+# Training results
+results/
+checkpoints/
+logs/
+wandb/
+
+# Data files (can be large)
+data/train/
+data/eval/
+*.jsonl
+*.json
+!data/dataset_info.json
+!configs/*.json
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+latex/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal information
+*_personal.txt
+*_private.txt
+api_keys.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# LLaMA-Factory framework (should be installed separately)
+LLaMA-Factory/
